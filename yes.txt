@@ -1,0 +1,47 @@
+set -x
+
+git clone <repo url>
+
+git clone <repo url>
+
+git remote -v
+
+git remote remove origin
+
+git remote -v
+
+git remote add origin <repo url>
+
+rm -rf repo-dir1/*
+cp -r repo-dir2/* repo-dir1/
+
+cd repo-dir1
+
+git checkout -b feature/test1
+
+git add .
+
+git commit -m "u"
+
+git push -u origin feature/test1
+
+####build image  ###
+
+cd ..
+
+git clone <repo url>
+
+
+sed -e '/provisioner/{:a;N;/}/!ba;h;d}' -e '/provisioner/{:b;N;/}/!bb;g}' <path of file1> | sed -e '/provisioner/{:c;N;/}/!bc;d}' -e '/provisioner/{:d;N;/}/!bd;r /dev/stdin' <pathe of file2>
+
+cd build-image
+
+git checkout -b feature/fix1
+
+git add .
+
+git commit -m "u"
+
+git push -u origin feature/image1
+
+#rm -rf repo-dir1/ repo-dir2/ repo-dir3/
